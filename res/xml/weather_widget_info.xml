@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The place is picked when the widget is added (WeatherSetupActivity) and can be changed later. Low on height
+     the widget drops the next days. Refreshed by the app (WidgetTicker), so updatePeriodMillis stays 0. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:configure="org.lineageos.pcwidgets.weather.WeatherSetupActivity"
+    android:description="@string/weather_description"
+    android:initialLayout="@layout/widget_weather"
+    android:previewLayout="@layout/widget_weather"
+    android:minWidth="110dp"
+    android:minHeight="110dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="40dp"
+    android:targetCellWidth="2"
+    android:targetCellHeight="2"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="reconfigurable" />

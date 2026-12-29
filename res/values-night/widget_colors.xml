@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_background">@android:color/system_surface_container_dark</color>
+    <color name="widget_text">@android:color/system_on_surface_dark</color>
+    <color name="widget_text_secondary">@android:color/system_on_surface_variant_dark</color>
+    <color name="widget_accent">@android:color/system_primary_dark</color>
+    <color name="widget_accent_secondary">@android:color/system_tertiary_dark</color>
+    <color name="widget_track">@android:color/system_outline_variant_dark</color>
+</resources>

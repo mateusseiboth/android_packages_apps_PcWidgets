@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tempo e agenda</string>
+    <string name="weather_title">Tempo</string>
+    <string name="weather_description">O tempo agora e nos próximos dias, para um lugar que você escolher</string>
+    <string name="calendar_title">Agenda</string>
+    <string name="calendar_description">Seus próximos eventos das agendas deste PC</string>
+    <string name="weather_setup_body">O tempo vem do Open-Meteo pela internet. Escolha o lugar.</string>
+    <string name="weather_use_location">Usar minha localização</string>
+    <string name="weather_city_hint">Cidade</string>
+    <string name="weather_search">Buscar</string>
+    <string name="weather_searching">Buscando</string>
+    <string name="weather_locating">Procurando sua localização</string>
+    <string name="weather_no_city">Nenhuma cidade encontrada. Confira o nome.</string>
+    <string name="weather_no_location">Não foi possível achar sua localização. Escolha uma cidade.</string>
+    <string name="weather_location_denied">Sem acesso à localização, escolha uma cidade.</string>
+    <string name="weather_offline">Sem conexão com a internet. Tente de novo.</string>
+    <string name="weather_your_location">Sua localização</string>
+    <string name="weather_tap_to_setup">Toque para escolher um lugar.</string>
+    <string name="weather_unavailable">Não foi possível obter o tempo. Confira a conexão com a internet.</string>
+    <string name="weather_range">Máx. %1$s, mín. %2$s</string>
+    <string name="weather_degrees">%1$d°</string>
+    <string name="weather_day_range">%1$s %2$s</string>
+    <string name="weather_clear">Céu limpo</string>
+    <string name="weather_mainly_clear">Poucas nuvens</string>
+    <string name="weather_partly_cloudy">Parcialmente nublado</string>
+    <string name="weather_overcast">Nublado</string>
+    <string name="weather_fog">Neblina</string>
+    <string name="weather_drizzle">Garoa</string>
+    <string name="weather_freezing_drizzle">Garoa congelante</string>
+    <string name="weather_rain">Chuva</string>
+    <string name="weather_freezing_rain">Chuva congelante</string>
+    <string name="weather_snow">Neve</string>
+    <string name="weather_showers">Pancadas de chuva</string>
+    <string name="weather_snow_showers">Pancadas de neve</string>
+    <string name="weather_thunderstorm">Tempestade</string>
+    <string name="weather_hail">Tempestade com granizo</string>
+    <string name="calendar_tap_to_allow">Toque para mostrar sua agenda.</string>
+    <string name="calendar_empty">Nada na agenda nesta semana.</string>
+    <string name="calendar_all_day">Dia inteiro</string>
+    <string name="calendar_no_title">Sem título</string>
+    <string name="calendar_today">Hoje</string>
+    <string name="calendar_tomorrow">Amanhã</string>
+    <string name="calendar_next">Próximo: %1$s %2$s</string>
+</resources>

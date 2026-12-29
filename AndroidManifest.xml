@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.lineageos.pcwidgets">
+
+    <!-- Weather: Open-Meteo's forecast and city search, only for a place the person picked. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Weather: "Use my location", asked when the person taps it. -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- Agenda: asked when the person taps the widget. -->
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PcWidgets">
+
+        <!-- Weather: picks the place when the widget is added, and again from the widget. -->
+        <activity
+            android:name=".weather.WeatherSetupActivity"
+            android:exported="true"
+            android:label="@string/weather_title"
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <!-- Agenda: asks for the calendar permission, with no window of its own. -->
+        <activity
+            android:name=".calendar.CalendarAccessActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Agenda: opens a tapped event in the calendar app. -->
+        <activity
+            android:name=".calendar.EventOpenActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.NoDisplay" />
+
+        <receiver
+            android:name=".weather.WeatherWidgetProvider"
+            android:exported="true"
+            android:label="@string/weather_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/weather_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".calendar.CalendarWidgetProvider"
+            android:exported="true"
+            android:label="@string/calendar_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <!-- An event was added, changed or removed. -->
+            <intent-filter>
+                <action android:name="android.intent.action.PROVIDER_CHANGED" />
+                <data
+                    android:scheme="content"
+                    android:host="com.android.calendar" />
+            </intent-filter>
+            <!-- The clock, the time zone or the language changed. -->
+            <intent-filter>
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/calendar_widget_info" />
+        </receiver>
+
+        <!-- The widgets' 15 minute timer (WidgetTicker). -->
+        <receiver
+            android:name=".WidgetTickReceiver"
+            android:exported="false" />
+    </application>
+</manifest>

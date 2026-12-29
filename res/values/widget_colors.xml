@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget colors: the wallpaper's light palette here, the dark one in values-night. The launcher inflates the
+     widget with its own configuration, so a theme switch recolors the widgets at once. -->
+<resources>
+    <color name="widget_background">@android:color/system_surface_container_light</color>
+    <color name="widget_text">@android:color/system_on_surface_light</color>
+    <color name="widget_text_secondary">@android:color/system_on_surface_variant_light</color>
+    <color name="widget_accent">@android:color/system_primary_light</color>
+    <color name="widget_accent_secondary">@android:color/system_tertiary_light</color>
+    <color name="widget_track">@android:color/system_outline_variant_light</color>
+</resources>

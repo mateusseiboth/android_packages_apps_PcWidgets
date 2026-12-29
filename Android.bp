@@ -1,0 +1,28 @@
+// PcWidgets: the weather and calendar widgets of LineageOS for PCs' desktop. The weather comes from Open-Meteo (no
+// account or key) only after the person picks a place; the agenda reads the calendars on the PC.
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "PcWidgets",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    platform_apis: true,
+    certificate: "platform",
+    system_ext_specific: true,
+    static_libs: [
+        "androidx.activity_activity",
+        "androidx.activity_activity-compose",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.foundation_foundation-layout",
+        "androidx.compose.material3_material3",
+    ],
+    optimize: {
+        optimize: true,
+        shrink_resources: true,
+    },
+}

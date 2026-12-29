@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather and agenda</string>
+    <string name="weather_title">Weather</string>
+    <string name="weather_description">The weather now and in the next days, for a place you choose</string>
+    <string name="calendar_title">Agenda</string>
+    <string name="calendar_description">Your next events from the calendars on this PC</string>
+    <string name="weather_setup_body">The weather comes from Open-Meteo over the internet. Choose the place.</string>
+    <string name="weather_use_location">Use my location</string>
+    <string name="weather_city_hint">City</string>
+    <string name="weather_search">Search</string>
+    <string name="weather_searching">Searching</string>
+    <string name="weather_locating">Finding your location</string>
+    <string name="weather_no_city">No city found. Check the name.</string>
+    <string name="weather_no_location">Couldn\'t find your location. Choose a city.</string>
+    <string name="weather_location_denied">Without location access, choose a city.</string>
+    <string name="weather_offline">No internet connection. Try again.</string>
+    <string name="weather_your_location">Your location</string>
+    <string name="weather_tap_to_setup">Tap to choose a place.</string>
+    <string name="weather_unavailable">Couldn\'t get the weather. Check the internet connection.</string>
+    <string name="weather_range">High %1$s, low %2$s</string>
+    <string name="weather_degrees">%1$d°</string>
+    <string name="weather_day_range">%1$s %2$s</string>
+    <string name="weather_clear">Clear sky</string>
+    <string name="weather_mainly_clear">Mostly clear</string>
+    <string name="weather_partly_cloudy">Partly cloudy</string>
+    <string name="weather_overcast">Cloudy</string>
+    <string name="weather_fog">Fog</string>
+    <string name="weather_drizzle">Drizzle</string>
+    <string name="weather_freezing_drizzle">Freezing drizzle</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_freezing_rain">Freezing rain</string>
+    <string name="weather_snow">Snow</string>
+    <string name="weather_showers">Rain showers</string>
+    <string name="weather_snow_showers">Snow showers</string>
+    <string name="weather_thunderstorm">Thunderstorm</string>
+    <string name="weather_hail">Thunderstorm with hail</string>
+    <string name="calendar_tap_to_allow">Tap to show your calendar.</string>
+    <string name="calendar_empty">Nothing on your calendar this week.</string>
+    <string name="calendar_all_day">All day</string>
+    <string name="calendar_no_title">No title</string>
+    <string name="calendar_today">Today</string>
+    <string name="calendar_tomorrow">Tomorrow</string>
+    <string name="calendar_next">Next: %1$s %2$s</string>
+</resources>
