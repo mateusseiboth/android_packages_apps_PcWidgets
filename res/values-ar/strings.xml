@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الطقس والأجندة</string>
+    <string name="weather_title">الطقس</string>
+    <string name="weather_description">الطقس الآن وفي الأيام القادمة، لمكان تختاره</string>
+    <string name="calendar_title">الأجندة</string>
+    <string name="calendar_description">أحداثك القادمة من التقاويم على هذا الحاسوب</string>
+    <string name="weather_setup_body">يأتي الطقس من Open-Meteo عبر الإنترنت. اختر المكان.</string>
+    <string name="weather_use_location">استخدام موقعي</string>
+    <string name="weather_city_hint">المدينة</string>
+    <string name="weather_search">بحث</string>
+    <string name="weather_searching">جارٍ البحث</string>
+    <string name="weather_locating">جارٍ تحديد موقعك</string>
+    <string name="weather_no_city">لم يُعثر على أي مدينة. تحقق من الاسم.</string>
+    <string name="weather_no_location">تعذّر العثور على موقعك. اختر مدينة.</string>
+    <string name="weather_location_denied">بدون صلاحية الوصول إلى الموقع، اختر مدينة.</string>
+    <string name="weather_offline">لا يوجد اتصال بالإنترنت. حاول مرة أخرى.</string>
+    <string name="weather_your_location">موقعك</string>
+    <string name="weather_tap_to_setup">انقر لاختيار مكان.</string>
+    <string name="weather_unavailable">تعذّر الحصول على الطقس. تحقق من اتصال الإنترنت.</string>
+    <string name="weather_range">العظمى %1$s، الصغرى %2$s</string>
+    <string name="weather_degrees">%1$d°</string>
+    <string name="weather_day_range">%1$s %2$s</string>
+    <string name="weather_clear">سماء صافية</string>
+    <string name="weather_mainly_clear">صافٍ في الغالب</string>
+    <string name="weather_partly_cloudy">غائم جزئياً</string>
+    <string name="weather_overcast">غائم</string>
+    <string name="weather_fog">ضباب</string>
+    <string name="weather_drizzle">رذاذ</string>
+    <string name="weather_freezing_drizzle">رذاذ متجمد</string>
+    <string name="weather_rain">مطر</string>
+    <string name="weather_freezing_rain">مطر متجمد</string>
+    <string name="weather_snow">ثلج</string>
+    <string name="weather_showers">زخات مطر</string>
+    <string name="weather_snow_showers">زخات ثلج</string>
+    <string name="weather_thunderstorm">عاصفة رعدية</string>
+    <string name="weather_hail">عاصفة رعدية مع بَرَد</string>
+    <string name="calendar_tap_to_allow">انقر لإظهار تقويمك.</string>
+    <string name="calendar_empty">لا شيء في تقويمك هذا الأسبوع.</string>
+    <string name="calendar_all_day">طوال اليوم</string>
+    <string name="calendar_no_title">بدون عنوان</string>
+    <string name="calendar_today">اليوم</string>
+    <string name="calendar_tomorrow">غداً</string>
+    <string name="calendar_next">التالي: %1$s %2$s</string>
+</resources>
