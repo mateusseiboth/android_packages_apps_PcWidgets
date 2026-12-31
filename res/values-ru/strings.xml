@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Погода и расписание</string>
+    <string name="weather_title">Погода</string>
+    <string name="weather_description">Погода сейчас и на ближайшие дни для выбранного вами места</string>
+    <string name="calendar_title">Расписание</string>
+    <string name="calendar_description">Ваши ближайшие события из календарей на этом ПК</string>
+    <string name="weather_setup_body">Погода загружается из Open-Meteo через интернет. Выберите место.</string>
+    <string name="weather_use_location">Использовать моё местоположение</string>
+    <string name="weather_city_hint">Город</string>
+    <string name="weather_search">Поиск</string>
+    <string name="weather_searching">Поиск</string>
+    <string name="weather_locating">Определение вашего местоположения</string>
+    <string name="weather_no_city">Город не найден. Проверьте название.</string>
+    <string name="weather_no_location">Не удалось определить ваше местоположение. Выберите город.</string>
+    <string name="weather_location_denied">Без доступа к местоположению выберите город.</string>
+    <string name="weather_offline">Нет подключения к интернету. Повторите попытку.</string>
+    <string name="weather_your_location">Ваше местоположение</string>
+    <string name="weather_tap_to_setup">Нажмите, чтобы выбрать место.</string>
+    <string name="weather_unavailable">Не удалось получить погоду. Проверьте подключение к интернету.</string>
+    <string name="weather_range">Макс. %1$s, мин. %2$s</string>
+    <string name="weather_degrees">%1$d°</string>
+    <string name="weather_day_range">%1$s %2$s</string>
+    <string name="weather_clear">Ясно</string>
+    <string name="weather_mainly_clear">Преимущественно ясно</string>
+    <string name="weather_partly_cloudy">Переменная облачность</string>
+    <string name="weather_overcast">Пасмурно</string>
+    <string name="weather_fog">Туман</string>
+    <string name="weather_drizzle">Морось</string>
+    <string name="weather_freezing_drizzle">Ледяная морось</string>
+    <string name="weather_rain">Дождь</string>
+    <string name="weather_freezing_rain">Ледяной дождь</string>
+    <string name="weather_snow">Снег</string>
+    <string name="weather_showers">Ливневый дождь</string>
+    <string name="weather_snow_showers">Ливневый снег</string>
+    <string name="weather_thunderstorm">Гроза</string>
+    <string name="weather_hail">Гроза с градом</string>
+    <string name="calendar_tap_to_allow">Нажмите, чтобы показать ваш календарь.</string>
+    <string name="calendar_empty">На этой неделе в календаре ничего нет.</string>
+    <string name="calendar_all_day">Весь день</string>
+    <string name="calendar_no_title">Без названия</string>
+    <string name="calendar_today">Сегодня</string>
+    <string name="calendar_tomorrow">Завтра</string>
+    <string name="calendar_next">Далее: %1$s %2$s</string>
+</resources>
